@@ -91,6 +91,13 @@ export default function HomePage() {
               >
                 Explore Courses <span>→</span>
               </Link>
+              <Link
+                className="text-link"
+                href="/states"
+                style={{ fontSize: "0.92rem" }}
+              >
+                Education by State <span>→</span>
+              </Link>
             </div>
           </div>
 
