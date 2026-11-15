@@ -53,6 +53,7 @@ export function SiteFooter() {
 
         <div className="footer-links">
           <Link href="/courses">Courses</Link>
+          <Link href="/states">Education by State</Link>
           <Link href="/about">About</Link>
           <Link href="/faq">FAQ</Link>
           <Link href="/contact">Contact</Link>
