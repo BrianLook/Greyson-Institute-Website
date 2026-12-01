@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import cartoons from "./sales-floor-cartoons/posts.json";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 
@@ -629,6 +630,15 @@ export default function GuidesPage() {
             </div>
           </div>
         </div>
+
+        <section style={{ margin: "3rem 0" }}>
+          <h2>Sales floor cartoons</h2>
+          <ul>
+            {cartoons.map((post) => (
+              <li key={post.slug}><Link href={`/guides/sales-floor-cartoons/${post.slug}`}>{post.title}</Link></li>
+            ))}
+          </ul>
+        </section>
 
         <div
           style={{
