@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { BuyerStory } from "@/components/BuyerStory";
 import Link from "next/link";
 import { CeShopAutomatedPromo } from "@/components/CeShopAutomatedPromo";
 
@@ -38,6 +39,7 @@ const paths = [
 export default function HomePage() {
   return (
     <>
+      <BuyerStory />
       <section className="hero">
         <div
           className="container hero-grid"
@@ -116,7 +118,6 @@ export default function HomePage() {
               src="/greyson-hero-study.png"
               alt="Professional real estate study workspace"
               fill
-              priority
               sizes="(max-width: 980px) 100vw, 55vw"
               style={{
                 objectFit: "cover",
