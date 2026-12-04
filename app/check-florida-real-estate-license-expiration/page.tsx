@@ -1,3 +1,6 @@
+import { readFile } from "node:fs/promises";
+import path from "node:path";
+import { CountyLicenseChallenge, type CountyCounts } from "@/components/CountyLicenseChallenge";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -85,7 +88,22 @@ const renewalPaths = [
 },
 ];
 
-export default function FloridaLicenseExpirationPage() {
+async function readCountySnapshot() {
+  try {
+    const contents = await readFile(path.join(process.cwd(), "public/data/florida-real-estate-licenses/meta.json"), "utf8");
+    const data = JSON.parse(contents);
+    if (!data.available || !data.countyCounts || !Object.keys(data.countyCounts).length) return null;
+    const asOf = new Intl.DateTimeFormat("en-US", {
+      month: "long", day: "numeric", year: "numeric", timeZone: "America/New_York",
+    }).format(new Date(data.sourceLastModified || data.fetchedAt));
+    return { counts: data.countyCounts as CountyCounts, asOf };
+  } catch {
+    return null;
+  }
+}
+
+export default async function FloridaLicenseExpirationPage() {
+  const snapshot = await readCountySnapshot();
   return (
     <section
       className="page-hero"
@@ -259,6 +277,13 @@ export default function FloridaLicenseExpirationPage() {
             should always be confirmed on the
             official Florida DBPR record.
           </p>
+          {snapshot && (
+            <p style={{ marginTop: "1rem" }}>
+              <a href="#county-challenge" style={{ textDecoration: "underline" }}>
+                Try the Florida county challenge
+              </a>
+            </p>
+          )}
         </div>
 
         <div
@@ -268,6 +293,8 @@ export default function FloridaLicenseExpirationPage() {
         >
           <FloridaLicenseExpirationCheck />
         </div>
+
+        {snapshot && <CountyLicenseChallenge {...snapshot} />}
 
         <div
           style={{

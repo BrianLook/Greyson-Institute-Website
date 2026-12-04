@@ -1,3 +1,5 @@
+import { countCountyLicense } from "./county-license-counts.mjs";
+
 const fs = await import("node:fs/promises");
 const path = await import("node:path");
 
@@ -611,6 +613,7 @@ async function writeNameBuckets() {
 function createSyncState() {
   return {
     recordCount: 0,
+    countyCounts: {},
     skippedRows: 0,
     nameIndexRecordCount: 0,
   };
@@ -782,6 +785,7 @@ function processLine(
       1;
   }
 
+  countCountyLicense(state.countyCounts, countyName, record);
   state.recordCount += 1;
 }
 
@@ -992,6 +996,7 @@ async function syncFloridaLicenses() {
         instructorContentLength,
       recordCount:
         state.recordCount,
+      countyCounts: state.countyCounts,
       bucketCount:
         licenseBuckets.size,
       skippedRows:

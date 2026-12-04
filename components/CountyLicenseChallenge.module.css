@@ -1,0 +1,21 @@
+.card {
+  background: #f4f7f4;
+  border-top: 3px solid #24665b;
+  color: #182c28;
+  margin: 0 0 4rem;
+  padding: clamp(1.35rem, 4vw, 3.25rem);
+  scroll-margin-top: 6rem;
+}
+.card h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.08; max-width: 26ch; }
+.controls { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-end; margin: 1.5rem 0; }
+.controls label { display: grid; gap: .4rem; font-weight: 600; }
+.controls :is(input,select,button) { border-radius: .35rem; min-height: 2.85rem; padding: .5rem .8rem; font: inherit; }
+.controls :is(input,select) { background: white; color: #162921; border: 1px solid #677971; width: 100%; }
+.controls input { max-width: 12rem; }
+.controls button { color: white; background: #195749; border: 1px solid #195749; cursor: pointer; }
+.controls :focus-visible, .card a:focus-visible { outline: 3px solid #315ad5; outline-offset: 3px; }
+.result { padding: 1rem; background: white; border-left: 3px solid #24665b; margin-bottom: 1.3rem; }
+.result strong { font-size: 1.9rem; }
+.result p { margin: .35rem 0; }
+.source { font-size: .94rem; line-height: 1.5; }
+.source a { text-decoration: underline; }
