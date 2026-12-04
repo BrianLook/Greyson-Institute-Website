@@ -1,0 +1,32 @@
+.main { max-width:1120px; margin:0 auto; padding:32px clamp(18px,4vw,54px) 70px; color:#193d3b; }
+.back,.share a,.follow a {text-decoration:underline;text-underline-offset:4px;}
+.header {max-width:780px;margin:36px 0 24px;}
+.eyebrow {font:700 .78rem var(--font-sans),sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#17645f;margin:0 0 10px;}
+.header h1 {font:600 clamp(2.9rem,7vw,5.5rem)/.98 var(--font-serif),Georgia,serif;margin:0;}
+.scene,.panel p,.follow p {line-height:1.6;}
+.scene {font-size:1.16rem;max-width:65ch;margin:16px 0 0;}
+.controls {display:inline-flex;gap:4px;padding:4px;border:1px solid #c2ccc3;border-radius:30px;margin-bottom:15px;}
+.controls button,.primary,.share button,.choices button {cursor:pointer;font:inherit;}
+.controls button {border:0;border-radius:22px;background:transparent;padding:8px 16px;color:#254542;}
+.controls button[aria-pressed=true],.primary {background:#175651;color:white;}
+.board {display:grid;grid-template-columns:1fr 1fr;align-items:center;background:#fcf8ed;border:1px solid #d9cdb5;border-radius:16px;overflow:hidden;}
+.art {width:100%;height:auto;display:block;}
+.panel {padding:clamp(18px,3vw,38px);}
+.panel h2,.follow h2 {font:600 clamp(1.85rem,3vw,2.6rem)/1.08 var(--font-serif),Georgia,serif;margin:0 0 16px;}
+.choices {display:grid;gap:9px;}
+.choices button {border:1px solid #b8baab;border-radius:8px;padding:12px;text-align:left;background:#fffefa;color:#183a36;display:flex;align-items:center;gap:12px;line-height:1.4;}
+.choices span {font-weight:bold;color:#85502f;}
+.choices button:hover,.choices button[aria-pressed=true]{background:#e2efe5;border-color:#26605b;}
+.primary,.share button {border:1px solid #185650;border-radius:8px;padding:10px 16px;font-weight:600;}
+.primary {margin-top:14px;}
+.primary:disabled {opacity:.48;cursor:default;}
+.lesson {margin:10px 0;}
+.yourLine {font-size:.9rem;color:#56605b;}
+.share {display:flex;align-items:center;flex-wrap:wrap;gap:18px;margin:20px 0;}
+.share button {color:#175651;background:transparent;}
+.shareField {display:grid;gap:4px;max-width:36rem;}
+.shareField input {font:inherit;padding:8px;width:100%;}
+.follow {margin-top:32px;border-top:1px solid #d9cdb5;padding-top:24px;}
+.follow p {margin:12px 0;}
+.main button:focus-visible,.main a:focus-visible,.main input:focus-visible {outline:3px solid #a34e20;outline-offset:2px;}
+@media(max-width:720px){.board {grid-template-columns:1fr;}.art{max-height:42svh;object-fit:contain;background:#efe7d6;}.header{margin-top:24px;}.panel{padding:20px;}}

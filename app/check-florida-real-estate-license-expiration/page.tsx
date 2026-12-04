@@ -295,6 +295,7 @@ export default async function FloridaLicenseExpirationPage() {
         </div>
 
         {snapshot && <CountyLicenseChallenge {...snapshot} />}
+        <p style={{margin: "1rem 0 3rem"}}>Have a minute? <a href="/guides/the-showing-is-yours" style={{textDecoration:"underline"}}>Play this week’s real estate showing →</a></p>
 
         <div
           style={{

@@ -632,6 +632,12 @@ export default function GuidesPage() {
         </div>
 
         <section style={{ margin: "3rem 0" }}>
+          <h2>The Showing Is Yours</h2>
+          <p>Step into a Florida showing, choose what to say, and hear the buyer’s reply. Play solo or bring it to a sales huddle.</p>
+          <Link href="/guides/the-showing-is-yours" style={{textDecoration: "underline"}}>Play this week’s showing →</Link>
+        </section>
+
+        <section style={{ margin: "3rem 0" }}>
           <h2>Sales floor cartoons</h2>
           <ul>
             {cartoons.map((post) => (
