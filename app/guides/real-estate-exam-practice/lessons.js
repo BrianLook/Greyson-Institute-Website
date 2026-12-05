@@ -1,0 +1,238 @@
+const lessons = [
+  {
+    title: "The neighbor wants a million",
+    alt: "The seller polishes his pineapple mailbox.",
+    quote: "“My neighbor wants a million. I have the same mailbox.”",
+    pages: [
+      {
+        lead: "Look for a price someone actually paid.",
+        detail:
+          "One bungalow is listed for $1 million. Another sold last week for $320,000. Start with the sale. The listing tells us what someone hopes to get.",
+        note: "Search clue 1 · Sold recently",
+        next: "Which sale would you use?",
+      },
+      {
+        lead: "Now compare homes a buyer might choose between.",
+        detail:
+          "Two homes sold last week. One is a similar bungalow on this street. The other is a waterfront mansion. Our buyer would cross-shop the bungalow, so its sale tells us more.",
+        note: "Recent sale + similar home and location = a useful comparable sale.",
+        next: "Try a different home",
+      },
+      {
+        lead: "You’re pricing a two-bedroom condo. Which record would you pull first?",
+        detail:
+          "The units in this example have similar interiors. Look for the strongest starting point.",
+        choices: [
+          "A similar unit in the building, listed yesterday",
+          "A similar unit in the building, sold last week",
+          "A penthouse twice the size, sold last week",
+        ],
+        right: 1,
+        why: [
+          "That unit is still for sale. Can you find a finished sale in the same building?",
+          "",
+          "That sale gives you a price, but the penthouse is twice the size. Which sold home is closer to yours?",
+        ],
+        win: "A recent sale in the same building, with similar features, gives you a useful comparable. Exam term: sales comparison approach.",
+        hint: "First find the completed sales. Then pick the closest match.",
+      },
+    ],
+  },
+  {
+    title: "The seller texted back",
+    alt: "The buyer studies a text beside a stack of moving boxes.",
+    quote: "“The seller said yes to the price. Can I book the movers?”",
+    pages: [
+      {
+        lead: "Put the offer and the reply side by side.",
+        detail:
+          "Read each promise. The $300,000 stayed the same. The closing moved from June 1 to June 15. That one change gives the buyer a new decision.",
+        note: "Buyer offered · $300,000, June 1     /     Seller proposes · $300,000, June 15",
+        next: "What is that called?",
+      },
+      {
+        lead: "A reply that proposes a changed deal is a counteroffer.",
+        detail:
+          "Tell the buyer, “The seller wants two more weeks. Does June 15 work for you?” Now the buyer can decide whether to accept the new terms.",
+        note: "Compare the price, the dates, and what’s included.",
+        next: "Try a different reply",
+      },
+      {
+        lead: "Your offer includes the patio furniture. The seller replies, “Same price and date, but I’m keeping the chairs.” What happened?",
+        choices: [
+          "The seller accepted every term",
+          "The seller made a counteroffer",
+        ],
+        right: 1,
+        why: [
+          "Read the furniture line again. Could the buyer still count on getting the chairs?",
+          "",
+        ],
+        win: "Counteroffer. The price and date match, but the furniture term changed. Your buyer gets to decide.",
+        hint: "Compare what the buyer asked to receive with what the seller is offering.",
+      },
+    ],
+  },
+  {
+    title: "Wait, didn’t the seller already pay?",
+    alt: "The buyer points to a calendar as her agent looks at the bill.",
+    quote: "",
+    pages: [
+      {
+        lead: "You’re buying Sam’s house on June 21.",
+        detail:
+          "On June 1, Sam paid the homeowners association (HOA) $300. That payment covers the whole month, including the days after the house becomes yours.",
+        note: "June HOA receipt · Paid by Sam · Balance $0",
+        next: "Who gets paid back?",
+      },
+      {
+        lead: "One bill covered two people’s days.",
+        detail:
+          "You become the owner on June 21. Sam’s payment covered the rest of June, including the days the house is yours. Who should get that part of the money back?",
+        choices: ["Sam, the seller", "The HOA"],
+        right: 0,
+        why: [
+          "",
+          "Look at the receipt. The HOA already has all $300. Who used his own money to cover your days?",
+        ],
+        win: "Sam, the seller! He already paid the HOA for all of June. At closing, you pay him back for your ten days.",
+        hint: "Think about whose money paid the bill on June 1.",
+        next: "Which days are mine?",
+      },
+      {
+        lead: "Tap the first day you pay for.",
+        detail:
+          "You buy Sam’s house on June 21. In this sale, you pay for closing day, even though your moving truck arrives June 25.",
+        calendar: "owners",
+        define: true,
+        next: "Show me the cost of one day",
+        win: "June 21 is day one. Sam covered that day for you, so it counts toward what you pay him back.",
+      },
+      {
+        lead: "Each day costs $10.",
+        detail:
+          "Sam paid $300 for all 30 days of June. That’s $300 ÷ 30 days = $10 per day. The calendar shows that daily cost in every square.",
+        calendar: "month",
+        next: "Count my days",
+      },
+      {
+        lead: "Start with the 21st and count it as day one.",
+        detail:
+          "Each tap adds one of your days and another $10. Stop when you reach June 30.",
+        calendar: "count",
+        next: "Settle up with Sam",
+      },
+      {
+        lead: "You pay Sam back $100 at closing.",
+        detail:
+          "Your ten days cost $100. That leaves Sam paying $200 for his twenty days. The HOA already received the full $300.",
+        note: "In July, you own the house all month. You pay the full $300 directly to the HOA.",
+        next: "What if I sell the house later?",
+      },
+      {
+        lead: "A few years later, you’re the seller.",
+        detail:
+          "You’ve paid all of June’s dues. This time, a new buyer takes over on June 25 and their share starts that day. Who gets paid back at closing?",
+        choices: ["I pay the new buyer", "The new buyer pays me"],
+        right: 1,
+        why: [
+          "You already paid for their days. Think back to Sam. Whose place are you in now?",
+          "",
+        ],
+        win: "You get paid back. You’re the one who covered the new buyer’s days.",
+        hint: "Picture your own name on the paid receipt.",
+        next: "Try the math as the seller",
+      },
+      {
+        heading: "What does one day cost?",
+        lead: "You paid $150 in HOA dues for June.",
+        detail:
+          "Give every day the same share. Try putting $1 on each of the 30 days.",
+        calendar: "deal",
+        whenSplit: {
+          heading: "One day costs $5.",
+          lead: "Your $150 covered all 30 days of June.",
+          detail: "",
+          calendar: "one",
+          choices: ["$5", "$150"],
+          right: 0,
+          why: [
+            "",
+            "The $150 covered every square. How much is on June 30 alone?",
+          ],
+          win: "One square, one day, $5 back to you.",
+          hint: "Read the amount on the marked square.",
+          next: "Next: What if the buyer owns the house for six days?",
+          prompt:
+            "You sell the house on June 30. The buyer owes you for that day only. How much do they pay you back?",
+        },
+      },
+      {
+        lead: "How much does the new buyer pay you back?",
+        detail:
+          "Their first day is June 25. Count each marked date through June 30. Each is worth $5.",
+        calendar: "practice",
+        choices: ["$25", "$30", "$150"],
+        right: 1,
+        why: [
+          "Count the 25th itself. It is the buyer’s first day.",
+          "",
+          "That covers all of June. Count only the buyer’s marked dates.",
+        ],
+        win: "Six days at $5 means the buyer pays you back $30. That’s proration, and you’ve now seen it from both sides.",
+        hint: "Count June 25, 26, 27, 28, 29 and 30. Add $5 for each date.",
+      },
+    ],
+  },
+];
+lessons.push({
+  title: "The $649 HOA challenge",
+  alt: "",
+  quote: "",
+  pages: [
+    {
+      heading: "How many days are yours?",
+      lead: "Sam paid $649 for all of June. You buy his house on June 24.",
+      detail:
+        "In this sale, your share starts on closing day. Count each date from the 24th through the 30th.",
+      dates: true,
+      choices: ["6 days", "7 days"],
+      right: 1,
+      why: [
+        "Start with the 24th as day one. Count each square, including the 30th.",
+        "",
+      ],
+      hint: "Touch each of the seven date squares once.",
+      win: "Seven days. Sam covered those seven days for you.",
+      next: "Find the price of one day",
+    },
+    {
+      heading: "What does one day cost?",
+      lead: "Spread $649 evenly over June’s 30 days.",
+      detail:
+        "Tap Open calculator. Enter 649 ÷ 30 =. Which number looks like your display?",
+      calc: "649 ÷ 30 =",
+      choices: ["21.6333…", "92.7142…"],
+      right: 0,
+      why: [
+        "",
+        "That uses the seven buyer days as the divisor. First spread the full bill over all 30 days.",
+      ],
+      hint: "Enter the whole bill, tap ÷, enter all 30 days, then tap =.",
+      win: "One day costs about $21.63. Keep the extra digits on the calculator until you finish.",
+      next: "Work out my seven days",
+    },
+    {
+      heading: "How much do you pay Sam back?",
+      lead: "You owe seven days at the daily price.",
+      detail:
+        "Your daily rate is ready in the calculator. Tap × 7 =, then close it. Enter the result rounded to the nearest cent.",
+      calc: "649 ÷ 30 × 7 =",
+      money: true,
+      hint: "The calculator gives 151.4333… Keep two digits after the decimal. The next digit is 3, so the cents stay the same.",
+      win: "$151.43 back to Sam. You split the monthly bill into days, counted your seven days and rounded once at the end.",
+      next: "Back to the HOA story",
+    },
+  ],
+});
+export default lessons;

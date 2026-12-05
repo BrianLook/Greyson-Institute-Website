@@ -1,0 +1,422 @@
+#exam-practice {
+  color-scheme: light dark;
+  --paper: light-dark(#fff9ed, #222821);
+  --ink: light-dark(#182e2b, #fff8eb);
+  --line: light-dark(#b5baac, #68796c);
+  --teal: light-dark(#075d52, #96d9c7);
+  --wash: light-dark(#e7f0e9, #303f35);
+  color: var(--ink);
+  font:
+    16px/1.45 system-ui,
+    sans-serif;
+}
+#exam-practice * {
+  box-sizing: border-box;
+}
+#exam-practice .lesson-card {
+  max-width: 760px;
+  margin: auto;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+}
+#exam-practice .lesson-bar,
+#exam-practice .pad {
+  padding: 12px 18px;
+}
+#exam-practice .lesson-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--line);
+}
+#exam-practice .brand {
+  font:
+    bold 20px Georgia,
+    serif;
+}
+#exam-practice .pick {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+#exam-practice button,
+#exam-practice select {
+  font: inherit;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 12px;
+  min-height: 44px;
+}
+#exam-practice button:hover,
+#exam-practice select:hover {
+  border-color: var(--teal);
+}
+
+#exam-practice h2 {
+  font:
+    600 clamp(22px, 4vw, 32px)/1.1 Georgia,
+    serif;
+  margin: 4px 0 8px;
+}
+#exam-practice p {
+  margin: 5px 0;
+}
+#exam-practice .dialogue {
+  font:
+    italic 18px/1.35 Georgia,
+    serif;
+}
+#exam-practice .ask {
+  font-weight: 650;
+  margin: 14px 0 8px;
+}
+#exam-practice .opts {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+#exam-practice .opts button {
+  text-align: left;
+}
+#exam-practice .feedback:not(:empty) {
+  padding: 10px 12px;
+  margin-top: 12px;
+  background: var(--wash);
+  border-radius: 7px;
+}
+#exam-practice .foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 10px;
+}
+#exam-practice .score {
+  font-size: 14px;
+  color: var(--teal);
+}
+#exam-practice .action {
+  color: var(--paper);
+  background: var(--teal);
+  border-color: var(--teal);
+}
+#exam-practice [hidden] {
+  display: none;
+}
+
+#exam-practice .tiles {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 3px;
+  margin: 8px 0;
+  max-width: 495px;
+}
+#exam-practice .tiles span {
+  display: grid;
+  place-items: center;
+  background: var(--wash);
+  border-radius: 3px;
+  min-height: 24px;
+  font-size: 13px;
+}
+#exam-practice .tiles .mine {
+  background: var(--teal);
+  color: var(--paper);
+  font-weight: 700;
+}
+#exam-practice .slip {
+  border-left: 3px solid var(--teal);
+  background: var(--wash);
+  padding: 9px 12px;
+  margin: 10px 0;
+}
+#exam-practice .slip small {
+  display: block;
+  margin-top: 4px;
+}
+#exam-practice .pad {
+  padding-bottom: 18px;
+}
+#exam-practice .hint {
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+#exam-practice .hoa-cal {
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  max-width: 470px;
+}
+#exam-practice .hoa-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 3px;
+  margin-top: 5px;
+}
+#exam-practice .hoa-grid > small {
+  text-align: center;
+}
+#exam-practice .hoa-date {
+  display: grid;
+  gap: 1px;
+  background: var(--wash);
+  padding: 2px 3px;
+  border-radius: 3px;
+}
+#exam-practice .hoa-date small {
+  font-size: 11px;
+}
+#exam-practice .hoa-date b {
+  font-size: clamp(10px, 3vw, 15px);
+  text-align: center;
+}
+#exam-practice .hoa-date.marked {
+  background: var(--teal);
+  color: var(--paper);
+}
+#exam-practice .hoa-total {
+  margin: 7px 0;
+  font-weight: 650;
+}
+#exam-practice .hoa-cal button {
+  margin: 2px;
+}
+
+#exam-practice .answer-win {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 3vw, 24px);
+  padding: 14px 18px;
+  margin: 10px 0;
+  color: #fff9e9;
+  background: #075e53;
+  border-radius: 12px;
+  border-bottom: 4px solid #05473f;
+}
+#exam-practice .yes {
+  display: block;
+  color: #fff3a8;
+  font:
+    bold clamp(42px, 9vw, 72px)/1 Georgia,
+    serif;
+  letter-spacing: -0.055em;
+  transform-origin: center;
+}
+#exam-practice .reason {
+  font-size: clamp(16px, 2.8vw, 20px);
+  line-height: 1.4;
+}
+@keyframes greyson-yes-pop {
+  0% {
+    transform: scale(0.72) rotate(-5deg);
+  }
+  65% {
+    transform: scale(1.1) rotate(1deg);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #exam-practice .just-won .yes {
+    animation: greyson-yes-pop 0.34s ease-out both;
+  }
+}
+@media (max-width: 480px) {
+  #exam-practice .answer-win {
+    display: grid;
+    gap: 6px;
+  }
+}
+
+#exam-practice .calculator {
+  box-sizing: border-box;
+  width: min(376px, calc(100% - 12px));
+  max-height: calc(100% - 12px);
+  max-height: calc(100dvh - 12px);
+  overflow: auto;
+  padding: 10px;
+  margin: auto;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+#exam-practice .calculator::backdrop {
+  background: rgba(0, 0, 0, 0.42);
+}
+#exam-practice .calc-head,
+#exam-practice .calc-tools {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: space-between;
+}
+#exam-practice .calc-result {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 64px;
+  gap: 6px;
+  position: sticky;
+  top: 0;
+  background: var(--paper);
+  z-index: 1;
+  margin: 4px 0;
+}
+#exam-practice .calc-display {
+  align-content: center;
+  min-width: 0;
+  font: 600 clamp(18px, 5vw, 27px)/1.12 monospace;
+  text-align: right;
+  background: var(--wash);
+  padding: 6px;
+  border-radius: 6px;
+  overflow-wrap: anywhere;
+}
+#exam-practice .equals {
+  background: #075e53;
+  color: white;
+  font-size: 28px;
+  font-weight: 700;
+}
+#exam-practice .calc-tools {
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+#exam-practice .calc-tools button {
+  padding: 3px 8px;
+  white-space: nowrap;
+}
+#exam-practice .calc-keys {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4px;
+}
+#exam-practice .calc-keys button {
+  font-size: 20px;
+  min-height: 44px;
+  padding: 2px;
+}
+@media (max-height: 335px) {
+  #exam-practice .calculator {
+    padding: 5px;
+  }
+  #exam-practice .calc-head button,
+  #exam-practice .calc-tools button {
+    min-height: 32px;
+    padding: 2px 8px;
+  }
+  #exam-practice .calc-keys {
+    gap: 2px;
+  }
+  #exam-practice .calc-keys button {
+    min-height: clamp(30px, 13dvh, 44px);
+  }
+}
+@media (min-width: 520px) and (max-height: 310px) {
+  #exam-practice .calculator {
+    width: min(600px, 97%);
+  }
+  #exam-practice .calc-keys {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+}
+#exam-practice .dates {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+#exam-practice .dates span {
+  padding: 6px;
+  border-radius: 4px;
+  background: var(--wash);
+}
+#exam-practice .money {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+#exam-practice .money input {
+  font: inherit;
+  width: 7em;
+  padding: 9px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+#exam-practice .hoa-grid .date-choice {
+  margin: 0;
+  min-width: 0;
+  min-height: 44px;
+  padding: 2px;
+  font-weight: 650;
+}
+#exam-practice .hoa-grid .marked small {
+  color: inherit;
+}
+#exam-practice .hoa-date .circled {
+  display: inline-grid;
+  place-items: center;
+  justify-self: center;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+#exam-practice .retry-message:not(:empty) {
+  margin: 8px 0;
+  padding: 12px 14px;
+  background: #fff0d9;
+  border-left: 4px solid #a54712;
+  border-radius: 6px;
+  color: #41230f;
+}
+#exam-practice .retry-message strong {
+  display: block;
+  font-size: 20px;
+  line-height: 1.3;
+}
+#exam-practice .money input[aria-invalid="true"] {
+  outline: 2px solid #a54712;
+}
+
+.exam-guide {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: clamp(18px, 4vw, 40px) 12px;
+}
+.exam-guide h1 {
+  font-size: clamp(32px, 6vw, 54px);
+  margin: 14px 0;
+}
+#exam-practice .scene {
+  width: 100%;
+  max-width: 100%;
+  max-height: none;
+  aspect-ratio: 2/1;
+  background-size: cover;
+  background-position: center;
+}
+#exam-practice .pick {
+  flex-wrap: wrap;
+}
+#exam-practice button {
+  cursor: pointer;
+}
+#exam-practice .foot {
+  flex-wrap: wrap;
+}
