@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-05",
+    "slug": "even-the-homework",
+    "title": "Forty percent off. Even the homework?",
+    "image": "/cartoons/2026-12-05-even-the-homework.jpg",
+    "alt": "At a Florida café, a buyer holds a thick real estate workbook and asks, “Forty percent off? Even the homework?” The agent replies, “Only the price. Nice try.” His board shows a $100 practice price, $40 saved and $60 paid.",
+    "paragraphs": [
+      "Try this with a new agent over coffee. Draw two boxes on a napkin. Label one “I save” and the other “I pay.” A practice price of $100 makes the first round easy. With 40% off, put $40 in the first box. Take that $40 away from the original $100. The $60 left goes in the second box.",
+      "Now try a $150 practice price. The first $100 saves you $40. The extra $50 is half as much, so it saves you another $20. That makes $60 saved and $90 paid. Check your work by adding the two boxes back together. They should give you the original $150.",
+      "The CE Shop’s December 1–31, 2026 offer gives 40% off eligible real estate pre-licensing with code IMAGINE40, subject to partner terms. The dollar amounts above are practice examples. Check the price of your chosen course at checkout."
+    ],
+    "showEnrollmentLink": true
+  },
+  {
     "date": "2026-12-04",
     "slug": "meet-me-by-the-fountain",
     "title": "Meet me by the fountain",

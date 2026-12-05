@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ceShopPartner } from "@/lib/ce-shop-partner";
 import posts from "../posts.json";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -35,6 +36,12 @@ export default async function Cartoon({ params }: Props) {
       <time dateTime={post.date}>{new Date(post.date).toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" })}</time>
       <Image src={post.image} alt={post.alt} width={1200} height={1200} sizes="(max-width: 820px) 90vw, 724px" style={{ width: "100%", height: "auto", marginTop: "1rem" }} />
       {post.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+      {post.showEnrollmentLink && (
+        <p>
+          <a href={ceShopPartner.coBrandedBaseUrl} rel="sponsored">Browse courses at Greyson.TheCEShop.com</a>.
+          {" "}Greyson Institute may earn a commission on enrollments through this link.
+        </p>
+      )}
     </article>
   );
 }
