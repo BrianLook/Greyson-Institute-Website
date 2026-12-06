@@ -294,9 +294,9 @@ lessons.push({
   pages: [
     {
       heading: "Who pays for June 12?",
-      lead: "The sale closes June 12. The agreement gives closing day to the seller.",
+      lead: "You’re buying a house. The sale closes June 12. You and the seller agree that closing day counts as the seller’s day for property taxes.",
       detail:
-        "The seller already paid the property taxes. For this exercise, $600 of that payment covers June. Work out how much the buyer pays the seller back for June alone.",
+        "That means the seller pays for June 1 through June 12, including the 12th. Your share starts the next day. The seller already paid the tax collector for all of June ($600), so at closing you pay the seller back for just your days.",
       prompt: "Use your knuckles. How many days does that $600 cover?",
       illustration: monthGuide,
       choices: ["30 days", "31 days"],
@@ -311,8 +311,8 @@ lessons.push({
     },
     {
       heading: "Whose day is the 12th?",
-      lead: "The agreement says the seller covers closing day, June 12.",
-      prompt: "What’s the first day the buyer owes the seller for?",
+      lead: "The seller’s last tax day is June 12. You start paying for the house’s taxes the next day.",
+      prompt: "What’s the first day you pay the seller back for?",
       choices: ["June 12", "June 13"],
       right: 1,
       why: [
@@ -362,7 +362,7 @@ lessons.push({
         "That covers all 30 days. The buyer only owes for 18 of them.",
       ],
       hint: "Ten days cost $200. Eight more days cost $160. Add them together.",
-      win: "$360 goes back to the seller. The seller’s own share is $240. Together that covers the $600 for June.",
+      win: "At closing, you pay the seller back $360 for your 18 days. That leaves the seller paying $240 for their 12 days. The tax collector already has the full $600.",
       next: "Back to the HOA story",
     },
   ],
