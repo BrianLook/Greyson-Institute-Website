@@ -367,4 +367,50 @@ lessons.push({
     },
   ],
 });
+lessons.push({
+  title: "Who gets closing day?",
+  alt: "The buyer points to a calendar while the agent checks the paperwork.",
+  quote: "",
+  pages: [
+    {
+      heading: "Who gets the June 12 square?",
+      lead: "You’re buying Sam’s house on June 12. He hands you the keys at noon.",
+      detail: "You and Sam need to split the property tax bill. Each date on the calendar counts once. Your agreement tells you whose share gets the closing date.",
+      note: "Your agreement says, “The seller pays property taxes through June 12.”",
+      prompt: "Whose share gets June 12?",
+      choices: ["Sam’s", "Mine", "Half a day each"],
+      right: 0,
+      why: [
+        "",
+        "Look at “through June 12.” Sam agreed to cover that date too. Your first day comes after it.",
+        "Noon is when you get the keys. Your agreement divides this bill into whole days. Who covers the 12th?",
+      ],
+      hint: "Picture Sam circling his dates. “Through the 12th” means he circles the 12th too.",
+      win: "Sam gets the June 12 square. His share ends on the 12th and yours starts on the 13th. Every day has someone to pay for it, and nobody pays twice.",
+      next: "Who gets paid back?",
+    },
+    {
+      heading: "Sam already paid. Now what?",
+      lead: "Sam prepaid the taxes for all of June. Your first day is June 13.",
+      prompt: "At closing, who gets money back for June 13–30?",
+      choices: ["I do", "Sam does"],
+      right: 1,
+      why: ["Look at the receipt. Whose money covered your days before you bought the house?", ""],
+      hint: "Imagine you paid for the whole month and someone else owed the last 18 days. Who would they pay back?",
+      win: "Sam does. You pay him back for your 18 days. He already covered them when he paid the tax bill.",
+      next: "Change one line in the agreement",
+    },
+    {
+      heading: "Same keys. Same noon. One line changes.",
+      lead: "This time the agreement says, “The buyer pays property taxes starting on closing day.” You still close June 12.",
+      prompt: "What’s the first day you pay Sam back for?",
+      choices: ["June 12", "June 13"],
+      right: 0,
+      why: ["", "June 13 was your first day in the first deal. This time your share starts on closing day. When do you close?"],
+      hint: "Find the word “starting.” Circle that date and count it as day one.",
+      win: "June 12. You cover June 12–30, which is 19 days. Changing that one line moved one day of taxes from Sam’s share to yours.",
+      next: "Try the HOA story",
+    },
+  ],
+});
 export default lessons;

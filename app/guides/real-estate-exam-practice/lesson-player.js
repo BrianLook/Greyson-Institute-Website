@@ -1,5 +1,5 @@
 import lessons from "./lessons";
-const images = ["mailbox", "seller-text", "hoa", "hoa", "hoa"];
+const images = ["mailbox", "seller-text", "hoa", "hoa", "hoa", "hoa"];
 export function mountLessonPlayer(root, selected, track) {
   const el = (s) => root.querySelector(s);
   const coreSceneCount = 3;
