@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-06",
+    "slug": "only-if-you-sod-the-fence",
+    "title": "Only if you plan to sod the fence",
+    "image": "/cartoons/2026-12-06-only-if-you-sod-the-fence.jpg",
+    "alt": "In a Florida backyard, an agent asks, “Same number for the fence and the sod?” The buyer points to grass draped over a fence picket and replies, “Only if you plan to sod the fence.”",
+    "paragraphs": [
+      "A buyer wants to fence all four sides of a rectangular yard and cover the whole lawn with sod. The yard measures 30 feet by 40 feet. Before reaching for a calculator, draw the yard on a scrap of paper. What would your pencil do for each job?",
+      "For the fence, trace the edge. Start at a corner and walk all the way back to it: 30 + 40 + 30 + 40 = 140 feet. That distance around the yard is its perimeter. For the sod, shade the middle. Imagine 30 rows with 40 one-foot squares in each row. That’s 1,200 square feet of grass. The space you shaded is the area.",
+      "Try it with a 10-by-20-foot dog run. How far would a dog walk on one lap along the fence? How much ground could it dig up? One lap is 60 feet. An ambitious digger has 200 square feet to work with."
+    ]
+  },
+  {
     "date": "2026-12-05",
     "slug": "even-the-homework",
     "title": "Forty percent off. Even the homework?",
