@@ -14,7 +14,10 @@
   box-sizing: border-box;
 }
 #exam-practice .lesson-card {
-  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  max-height: max(11rem, var(--player-room, 75dvh));
+  max-width: 1060px;
   margin: auto;
   background: var(--paper);
   border: 1px solid var(--line);
@@ -96,7 +99,9 @@
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  margin-top: 10px;
+  padding: 6px 12px;
+  border-top: 1px solid var(--line);
+  flex-shrink: 0;
 }
 #exam-practice .score {
   font-size: 14px;
@@ -395,18 +400,19 @@
 }
 
 .exam-guide {
-  max-width: 800px;
+  max-width: 1100px;
   margin: 0 auto;
-  padding: clamp(18px, 4vw, 40px) 12px;
+  padding: 8px 12px;
 }
 .exam-guide h1 {
-  font-size: clamp(32px, 6vw, 54px);
-  margin: 14px 0;
+  font-size: clamp(22px, 3vw, 32px);
+  line-height: 1.15;
+  margin: 0;
 }
 #exam-practice .scene {
   width: 100%;
   max-width: 100%;
-  max-height: none;
+  max-height: min(22dvh, 200px);
   aspect-ratio: 2/1;
   background-size: cover;
   background-position: center;
@@ -419,4 +425,83 @@
 }
 #exam-practice .foot {
   flex-wrap: wrap;
+}
+
+.practice-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+#exam-practice .lesson-bar {
+  flex: none;
+  padding: 4px 12px;
+}
+#exam-practice .lesson-body {
+  min-height: 0;
+  overflow: auto;
+  padding: 2px;
+}
+#exam-practice .lesson-body :is(button, input) {
+  scroll-margin-block: 8px;
+}
+#exam-practice .pad {
+  min-width: 0;
+  padding: 8px 12px;
+}
+#exam-practice .foot .action {
+  margin-left: auto;
+  min-width: 0;
+}
+#exam-practice .foot:not(:has(> :not([hidden]))) {
+  display: none;
+}
+@media (min-width: 780px) {
+  #exam-practice .lesson-body:has(.scene:not([hidden])) {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: center;
+  }
+  #exam-practice .scene {
+    max-height: none;
+    background-size: contain;
+    background-repeat: no-repeat;
+  }
+  #exam-practice .pad:has(.hoa-cal) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+    align-content: start;
+    column-gap: 20px;
+  }
+  #exam-practice .pad:has(.hoa-cal) > .opts {
+    display: contents;
+  }
+  #exam-practice .pad:has(.hoa-cal) > *,
+  #exam-practice .pad:has(.hoa-cal) > .opts > * {
+    grid-column: 1;
+  }
+  #exam-practice .pad:has(.hoa-cal) > .opts > .hoa-cal {
+    grid-column: 2;
+    grid-row: 1 / span 14;
+    width: 100%;
+    margin: 0;
+  }
+}
+@media (max-width: 600px) {
+  #exam-practice .brand {
+    display: none;
+  }
+  #exam-practice .scene {
+    max-height: min(18dvh, 130px);
+  }
+  #exam-practice .foot .score {
+    flex: 1;
+    font-size: 12px;
+  }
+}
+
+#exam-practice .pad > .opts {
+  display: block;
 }

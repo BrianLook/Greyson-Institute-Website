@@ -294,9 +294,9 @@ export function mountLessonPlayer(root, selected, track) {
     el("h2").textContent = s.heading || g.title;
     el(".dialogue").textContent = p === 0 ? g.quote : "";
     el(".ask").textContent = s.lead;
-    el(".scene").hidden = Boolean(s.heading) && !(index === 2 && p === 0);
+    el(".scene").hidden = p > 0 || !g.alt;
     pick.replaceChildren();
-    pick.style.display = "block";
+
     feedback.textContent = "";
     if (s.detail && !(s.calendar === "deal" && share === 5)) {
       const d = document.createElement("p");
@@ -445,14 +445,7 @@ export function mountLessonPlayer(root, selected, track) {
       harder.classList.add("action-bonus");
       pick.append(harder);
     }
-    if (p > 0) {
-      const back = makeButton("← Previous step", () => {
-        step--;
-        enterStep();
-      });
-      back.classList.add("hint");
-      pick.append(back);
-    }
+    el(".previous").hidden = p === 0;
     el(".score").hidden = Boolean(s.heading);
     el(".score").textContent =
       "Agent Notebook · " + earned.size + " / 3 skills earned";
@@ -477,6 +470,7 @@ export function mountLessonPlayer(root, selected, track) {
     if (page.calendar === "count") counted = 1;
     if (page.calendar === "deal") share = 0;
     show();
+    el(".lesson-body").scrollTop = 0;
   }
   function startScene(selected) {
     clearCalc();
@@ -512,6 +506,12 @@ export function mountLessonPlayer(root, selected, track) {
     let nextScene = (index + 1) % bonusIndex;
     while (earned.has(nextScene)) nextScene = (nextScene + 1) % bonusIndex;
     startScene(nextScene);
+  };
+  el(".previous").onclick = () => {
+    if (step > 0) {
+      step--;
+      enterStep();
+    }
   };
   select.onchange = () => startScene(select.selectedIndex);
   startScene(selected);

@@ -17,11 +17,13 @@ export const metadata: Metadata = {
 
 export default function ExamPracticePage() {
   return (
-    <main className="exam-guide">
-      <Link href="/guides">← Guides</Link>
-      <h1>Real estate exam practice</h1>
+    <section className="exam-guide">
+      <div className="practice-heading">
+        <Link href="/guides">← Guides</Link>
+        <h1>Real estate exam practice</h1>
+      </div>
       <Practice />
       <noscript>Turn on JavaScript to play the practice scenes.</noscript>
-    </main>
+    </section>
   );
 }

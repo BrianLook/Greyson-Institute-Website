@@ -10,7 +10,41 @@ export default function Practice() {
     if (!root.current) return;
     const requested = new URLSearchParams(window.location.search).get("scene");
     const index = scenes.indexOf(requested ?? "hoa");
-    return mountLessonPlayer(
+    const player = root.current;
+    const header = document.querySelector(".site-header");
+    const heading = player.previousElementSibling;
+    let banner: Element | null = null;
+    function fitPlayer() {
+      const top = player.getBoundingClientRect().top + window.scrollY;
+      const bottom = Math.min(
+        window.visualViewport?.height ?? window.innerHeight,
+        banner?.getBoundingClientRect().top ?? window.innerHeight,
+      );
+      player.style.setProperty(
+        "--player-room",
+        Math.floor(bottom - top - 8) + "px",
+      );
+    }
+    const sizes = new ResizeObserver(fitPlayer);
+    if (header) sizes.observe(header);
+    if (heading) sizes.observe(heading);
+    function syncBanner() {
+      const current = document.querySelector(
+        'aside[aria-labelledby="analytics-consent-heading"]',
+      );
+      if (banner !== current) {
+        if (banner) sizes.unobserve(banner);
+        banner = current;
+        if (banner) sizes.observe(banner);
+      }
+      fitPlayer();
+    }
+    const siblings = new MutationObserver(syncBanner);
+    siblings.observe(document.body, { childList: true });
+    window.visualViewport?.addEventListener("resize", fitPlayer);
+    window.addEventListener("resize", fitPlayer);
+    syncBanner();
+    const unmount = mountLessonPlayer(
       root.current,
       index < 0 ? 2 : index,
       (event, scene) => {
@@ -19,6 +53,13 @@ export default function Practice() {
         });
       },
     );
+    return () => {
+      sizes.disconnect();
+      siblings.disconnect();
+      window.visualViewport?.removeEventListener("resize", fitPlayer);
+      window.removeEventListener("resize", fitPlayer);
+      unmount();
+    };
   }, []);
   return (
     <div id="exam-practice" ref={root}>
@@ -35,17 +76,27 @@ export default function Practice() {
             </select>
           </label>
         </div>
-        <div className="scene" role="img"></div>
-        <div className="pad">
-          <h2>Wait, didn’t the seller already pay?</h2>
-          <p className="dialogue"></p>
-          <p className="ask"></p>
-          <div className="opts"></div>
-          <p className="feedback" aria-live="polite"></p>
-          <div className="foot">
-            <span className="score" aria-live="polite"></span>
-            <button className="action cursor-interaction" hidden></button>
+        <div
+          className="lesson-body"
+          role="region"
+          aria-label="Current question"
+          tabIndex={0}
+        >
+          <div className="scene" role="img"></div>
+          <div className="pad">
+            <h2>Wait, didn’t the seller already pay?</h2>
+            <p className="dialogue"></p>
+            <p className="ask"></p>
+            <div className="opts"></div>
+            <p className="feedback" aria-live="polite"></p>
           </div>
+        </div>
+        <div className="foot">
+          <button className="previous" type="button" hidden>
+            ← Back
+          </button>
+          <span className="score" aria-live="polite"></span>
+          <button className="action cursor-interaction" hidden></button>
         </div>
       </section>
       <dialog className="calculator" aria-label="Practice calculator">
