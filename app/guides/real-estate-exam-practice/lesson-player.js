@@ -288,13 +288,15 @@ export function mountLessonPlayer(root, selected, track) {
       page = g.pages[p];
     const s = page.whenSplit && share === 5 ? page.whenSplit : page;
     select.selectedIndex = index;
-    el(".scene").style.backgroundImage =
-      "url(/exam-practice/" + images[index] + ".webp)";
-    el(".scene").setAttribute("aria-label", g.alt);
+    const scene = el(".scene");
+    const image = s.illustration;
+    scene.hidden = !image && (p > 0 || !g.alt);
+    scene.classList.toggle("month-guide", Boolean(image));
+    scene.style.backgroundImage = `url("${image?.src ?? "/exam-practice/" + images[index] + ".webp"}")`;
+    scene.setAttribute("aria-label", image?.alt ?? g.alt);
     el("h2").textContent = s.heading || g.title;
     el(".dialogue").textContent = p === 0 ? g.quote : "";
     el(".ask").textContent = s.lead;
-    el(".scene").hidden = p > 0 || !g.alt;
     pick.replaceChildren();
 
     feedback.textContent = "";

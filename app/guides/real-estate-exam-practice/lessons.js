@@ -122,8 +122,29 @@ const lessons = [
           "Sam covers June 1–20. Tap the next date to mark where your share starts.",
         calendar: "owners",
         define: true,
-        next: "Show me the cost of one day",
+        next: "How many days are in June?",
         win: "June 21 is day one. Sam covered that day for you, so it counts toward what you pay him back.",
+      },
+      {
+        heading: "Count the months on your knuckles",
+        lead: "Sam paid $300 for all of June. How many days does that cover?",
+        detail:
+          "Hold your fists together, knuckles up. Start at your left pinky with January. Say one month at each bump or dip until you reach June.",
+        illustration: {
+          src: "/exam-practice/knuckle-months.webp",
+          alt: "Left fist, from the pinky: January on a knuckle, February in a dip, March up, April down, May up, June down, July up. Jump to the right index knuckle for August, then September down, October up, November down, December up.",
+        },
+        note: "Knuckles mean 31 days. Dips mean 30, except February: 28 days, or 29 in a leap year.",
+        choices: ["28 days", "30 days", "31 days"],
+        right: 1,
+        why: [
+          "February is the short month. Keep counting to the dip between May and July.",
+          "",
+          "May and July sit on knuckles. June sits in the dip between them. How many days does that dip mean?",
+        ],
+        hint: "Say it out loud: January up, February down, March up, April down, May up, June down.",
+        win: "June lands in a dip. That gives you 30 days to split Sam’s $300 across.",
+        next: "Find the cost of one day",
       },
       {
         lead: "Each day costs $10.",

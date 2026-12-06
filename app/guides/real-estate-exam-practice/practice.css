@@ -505,3 +505,10 @@
 #exam-practice .pad > .opts {
   display: block;
 }
+
+#exam-practice .scene.month-guide {
+  aspect-ratio: 16 / 9;
+  max-height: none;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
