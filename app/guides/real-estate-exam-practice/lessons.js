@@ -374,7 +374,7 @@ lessons.push({
   pages: [
     {
       heading: "Can we make it June 12?",
-      lead: "You want to buy Sam’s house. You ask, “Can we finish the sale on June 10?” Sam says, “I need two more days to pack.”",
+      lead: "You want to buy Sam’s house. You ask, “Can we schedule the closing for June 10?” Sam says, “I need two more days to pack.”",
       detail: "June 12 works for both of you. Your agent writes June 12 in the contract, the written deal you and Sam sign. The day the sale goes through is called closing day.",
       prompt: "Who agreed on June 12?",
       choices: ["Sam and me", "Our real estate agents", "The person handling the closing"],
