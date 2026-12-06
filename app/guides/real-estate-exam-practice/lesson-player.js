@@ -516,8 +516,10 @@ export function mountLessonPlayer(root, selected, track) {
     }
   };
   select.onchange = () => startScene(select.selectedIndex);
+  select.disabled = false;
   startScene(selected);
   return () => {
+    select.disabled = true;
     calc.onclose = null;
     calc.onkeydown = null;
     if (calc.open) calc.close();

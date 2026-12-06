@@ -68,7 +68,7 @@ export default function Practice() {
           <span className="brand">Agent Notebook</span>
           <label className="pick">
             Play a scene{" "}
-            <select defaultValue="The HOA dues">
+            <select defaultValue="The HOA dues" disabled>
               <option>The mailbox</option>
               <option>The seller’s text</option>
               <option>The HOA dues</option>
