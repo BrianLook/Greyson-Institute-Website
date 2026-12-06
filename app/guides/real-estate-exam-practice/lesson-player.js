@@ -1,8 +1,8 @@
 import lessons from "./lessons";
-const images = ["mailbox", "seller-text", "hoa", "hoa"];
+const images = ["mailbox", "seller-text", "hoa", "hoa", "hoa"];
 export function mountLessonPlayer(root, selected, track) {
   const el = (s) => root.querySelector(s);
-  const bonusIndex = lessons.length - 1;
+  const coreSceneCount = 3;
   let index = 2;
   let step = 0;
   let started = false;
@@ -138,7 +138,7 @@ export function mountLessonPlayer(root, selected, track) {
       completed = true;
       track("exam_scene_complete", index);
     }
-    if (step === lessons[index].pages.length - 1 && index !== bonusIndex)
+    if (step === lessons[index].pages.length - 1 && index < coreSceneCount)
       earned.add(index);
     show(true);
     next.focus({
@@ -442,7 +442,7 @@ export function mountLessonPlayer(root, selected, track) {
     }
     if (index === 2 && p === g.pages.length - 1 && won) {
       const harder = makeButton("Try the harder $649 HOA challenge", () =>
-        startScene(bonusIndex),
+        startScene(coreSceneCount),
       );
       harder.classList.add("action-bonus");
       pick.append(harder);
@@ -496,17 +496,17 @@ export function mountLessonPlayer(root, selected, track) {
       enterStep();
       return;
     }
-    if (index === bonusIndex) {
+    if (index >= coreSceneCount) {
       startScene(2);
       return;
     }
-    if (earned.size === bonusIndex) {
+    if (earned.size === coreSceneCount) {
       earned.clear();
       startScene(2);
       return;
     }
-    let nextScene = (index + 1) % bonusIndex;
-    while (earned.has(nextScene)) nextScene = (nextScene + 1) % bonusIndex;
+    let nextScene = (index + 1) % coreSceneCount;
+    while (earned.has(nextScene)) nextScene = (nextScene + 1) % coreSceneCount;
     startScene(nextScene);
   };
   el(".previous").onclick = () => {

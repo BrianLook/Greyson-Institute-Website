@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import { analyticsSender } from "@/lib/site-analytics";
 import { mountLessonPlayer } from "./lesson-player";
-const scenes = ["mailbox", "seller-text", "hoa", "hoa-challenge"];
+const scenes = ["mailbox", "seller-text", "hoa", "hoa-challenge", "june-taxes"];
 export default function Practice() {
   const root = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -73,6 +73,7 @@ export default function Practice() {
               <option>The seller’s text</option>
               <option>The HOA dues</option>
               <option>The $649 HOA challenge</option>
+              <option>The June property tax question</option>
             </select>
           </label>
         </div>

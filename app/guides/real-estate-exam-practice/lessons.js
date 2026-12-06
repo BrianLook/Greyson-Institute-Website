@@ -1,3 +1,8 @@
+const monthGuide = {
+  src: "/exam-practice/knuckle-months.webp",
+  alt: "Left fist, from the pinky: January on a knuckle, February in a dip, March up, April down, May up, June down, July up. Jump to the right index knuckle for August, then September down, October up, November down, December up.",
+};
+
 const lessons = [
   {
     title: "The neighbor wants a million",
@@ -130,10 +135,7 @@ const lessons = [
         lead: "Sam paid $300 for all of June. How many days does that cover?",
         detail:
           "Hold your fists together, knuckles up. Start at your left pinky with January. Say one month at each bump or dip until you reach June.",
-        illustration: {
-          src: "/exam-practice/knuckle-months.webp",
-          alt: "Left fist, from the pinky: January on a knuckle, February in a dip, March up, April down, May up, June down, July up. Jump to the right index knuckle for August, then September down, October up, November down, December up.",
-        },
+        illustration: monthGuide,
         note: "Knuckles mean 31 days. Dips mean 30, except February: 28 days, or 29 in a leap year.",
         choices: ["28 days", "30 days", "31 days"],
         right: 1,
@@ -281,6 +283,86 @@ lessons.push({
       money: true,
       hint: "The calculator gives 151.4333… Keep two digits after the decimal. The next digit is 3, so the cents stay the same.",
       win: "$151.43 back to Sam. You split the monthly bill into days, counted your seven days and rounded once at the end.",
+      next: "Back to the HOA story",
+    },
+  ],
+});
+lessons.push({
+  title: "Who pays for June 12?",
+  alt: "",
+  quote: "",
+  pages: [
+    {
+      heading: "Who pays for June 12?",
+      lead: "The sale closes June 12. The agreement gives closing day to the seller.",
+      detail:
+        "The seller already paid the property taxes. For this exercise, $600 of that payment covers June. Work out how much the buyer pays the seller back for June alone.",
+      prompt: "Use your knuckles. How many days does that $600 cover?",
+      illustration: monthGuide,
+      choices: ["30 days", "31 days"],
+      right: 0,
+      why: [
+        "",
+        "Find May on a knuckle. June is in the next dip. Only February is the extra-short dip.",
+      ],
+      hint: "Start with January on your left pinky knuckle. June lands in the dip just before July.",
+      win: "June has 30 days. That’s the whole month the $600 covers.",
+      next: "Find the buyer’s first day",
+    },
+    {
+      heading: "Whose day is the 12th?",
+      lead: "The agreement says the seller covers closing day, June 12.",
+      prompt: "What’s the first day the buyer owes the seller for?",
+      choices: ["June 12", "June 13"],
+      right: 1,
+      why: [
+        "The seller already covers the 12th as their own day. Move forward one date.",
+        "",
+      ],
+      hint: "Say the seller’s last date out loud. Now say the very next date.",
+      win: "June 13. The seller covers June 1–12. The buyer covers June 13–30.",
+      next: "Count the buyer’s days",
+    },
+    {
+      heading: "How many days are the buyer’s?",
+      lead: "June has 30 days. The first 12 belong to the seller.",
+      prompt: "Take those 12 away. How many days are left?",
+      choices: ["17 days", "18 days", "19 days"],
+      right: 1,
+      why: [
+        "June 13 counts as a full day, too. Try 30 minus 12.",
+        "",
+        "That would count June 12 for the buyer as well. The seller covers that day.",
+      ],
+      hint: "Thirty days minus ten leaves twenty. Take away two more.",
+      win: "18 days. The seller’s 12 and the buyer’s 18 add back up to 30.",
+      next: "Price one day",
+    },
+    {
+      heading: "What does one day cost?",
+      lead: "June’s $600 covers 30 days. Split it evenly.",
+      choices: ["$20 a day", "$50 a day"],
+      right: 0,
+      why: [
+        "",
+        "Twelve is the seller’s day count. The $600 covers all 30 days, so divide by 30.",
+      ],
+      hint: "If 3 days cost $60, what does 1 day cost?",
+      win: "$600 ÷ 30 = $20 per day. Now you have a price for each of the buyer’s days.",
+      next: "Pay the seller back",
+    },
+    {
+      heading: "How much does the buyer owe the seller?",
+      lead: "The seller prepaid the taxes. The buyer owes 18 days at $20 each.",
+      choices: ["$240", "$360", "$600"],
+      right: 1,
+      why: [
+        "That covers the seller’s 12 days. Multiply $20 by the buyer’s 18 days.",
+        "",
+        "That covers all 30 days. The buyer only owes for 18 of them.",
+      ],
+      hint: "Ten days cost $200. Eight more days cost $160. Add them together.",
+      win: "$360 goes back to the seller. The seller’s own share is $240. Together that covers the $600 for June.",
       next: "Back to the HOA story",
     },
   ],
