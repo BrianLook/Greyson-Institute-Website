@@ -5,6 +5,8 @@ import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { BrandLockup } from "./BrandMark";
 
+const gamesPath = "/guides/real-estate-exam-practice";
+
 const guidePaths = [
   "/guides",
   "/how-to-get-a-florida-real-estate-license",
@@ -60,7 +62,7 @@ export function SiteHeader() {
   }
 
   function isGuidesSection() {
-    return guidePaths.some(
+    return !isCurrentPage(gamesPath) && guidePaths.some(
       (path) => pathname === path || pathname.startsWith(`${path}/`),
     );
   }
@@ -195,6 +197,13 @@ export function SiteHeader() {
           </Link>
 
           <Link
+            href={gamesPath}
+            aria-current={isCurrentPage(gamesPath) ? "page" : undefined}
+          >
+            Games
+          </Link>
+
+          <Link
             href="/guides"
             aria-current={isGuidesSection() ? "page" : undefined}
           >
@@ -281,6 +290,14 @@ export function SiteHeader() {
               onClick={handleNavClick}
             >
               Courses
+            </Link>
+
+            <Link
+              href={gamesPath}
+              aria-current={isCurrentPage(gamesPath) ? "page" : undefined}
+              onClick={handleNavClick}
+            >
+              Games
             </Link>
 
             <Link
