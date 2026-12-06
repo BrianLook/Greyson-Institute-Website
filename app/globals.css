@@ -86,6 +86,29 @@ textarea {
 }
 
 
+.site-header .games-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding-inline: 16px;
+  border-radius: 6px;
+  background: #075a50;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  opacity: 1;
+}
+
+.site-header .games-button:hover {
+  background: #16433d;
+}
+
+.site-header .games-shortcut {
+  display: none;
+}
+
 /* MOBILE MENU */
 
 .mobile-menu {
@@ -646,12 +669,16 @@ p {
     display: none;
   }
 
+  .site-header .games-shortcut {
+    display: inline-flex;
+  }
+
   .mobile-menu {
     display: block;
   }
 
   .header-inner {
-    grid-template-columns: 1fr auto auto;
+    grid-template-columns: minmax(0, 1fr) auto auto auto;
     gap: 14px;
   }
 
@@ -707,7 +734,7 @@ p {
 
   .header-inner {
     min-height: 76px;
-    grid-template-columns: 1fr auto;
+    grid-template-columns: minmax(0, 1fr) auto auto;
     gap: 12px;
   }
 

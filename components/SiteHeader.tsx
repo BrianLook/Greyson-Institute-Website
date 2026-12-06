@@ -198,6 +198,7 @@ export function SiteHeader() {
 
           <Link
             href={gamesPath}
+            className="games-button"
             aria-current={isCurrentPage(gamesPath) ? "page" : undefined}
           >
             Games
@@ -249,6 +250,15 @@ export function SiteHeader() {
           aria-current={isCurrentPage("/courses") ? "page" : undefined}
         >
           Explore Courses
+        </Link>
+
+        <Link
+          href={gamesPath}
+          className="games-button games-shortcut"
+          aria-current={isCurrentPage(gamesPath) ? "page" : undefined}
+          onClick={handleNavClick}
+        >
+          Games
         </Link>
 
         <details
