@@ -84,7 +84,7 @@ export default function HomePage() {
                 Find My Exact Path
               </Link>
 
-              <Link className="text-link" href="/guides/real-estate-exam-practice">Play an exam practice game →</Link>
+              <Link className="text-link" href="/guides/real-estate-exam-practice">Play a real estate game →</Link>
               <Link
                 className="text-link"
                 href="/courses"

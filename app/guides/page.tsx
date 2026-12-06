@@ -353,7 +353,7 @@ export default function GuidesPage() {
             education journey — from getting your first license through exam
             preparation, renewal, broker advancement, and instructor education.
           </p>
-          <Link className="text-link" href="/guides/real-estate-exam-practice">Play the real estate exam practice games →</Link>
+          <Link className="text-link" href="/guides/real-estate-exam-practice">Play the real estate games →</Link>
         </div>
 
         <div
