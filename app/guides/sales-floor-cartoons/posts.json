@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-11",
+    "slug": "too-soon-to-name-the-flamingo",
+    "title": "Too soon to name the flamingo?",
+    "image": "/cartoons/2026-12-11-too-soon-to-name-the-flamingo.jpg",
+    "alt": "An agent says, “You offered $400,000. The seller says $405,000.” The buyer hugs a giant pink lawn flamingo and asks, “Too soon to name the flamingo?”",
+    "paragraphs": [
+      "You offer $400,000 for a house. The seller sends back the paperwork with one change. The price now reads $405,000."
+    ],
+    "challenge": {
+      "question": "Did the seller accept your $400,000 offer?",
+      "choices": [
+        "A. Yes, start packing.",
+        "B. No, the seller changed the price.",
+        "C. Only if the flamingo stays."
+      ],
+      "correct": 1,
+      "hints": [
+        "Try again. Put the two prices side by side. Did the seller agree to the number you offered?",
+        "",
+        "Floyd appreciates your loyalty. Try again. Which number changed on the paperwork?"
+      ],
+      "explanation": "The seller asked for $5,000 more. That new proposal is a counteroffer. You get to decide whether to accept it, turn it down or propose another price.",
+      "next": "What if the price stays the same but the closing date changes?",
+      "scene": "seller-text"
+    }
+  },
+  {
     "date": "2026-12-10",
     "slug": "where-does-the-tree-live-in-july",
     "title": "Where does my Christmas tree live in July?",
