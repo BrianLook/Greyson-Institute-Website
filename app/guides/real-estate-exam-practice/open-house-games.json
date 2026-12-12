@@ -1,0 +1,690 @@
+[
+  {
+    "slug": "beach-mile",
+    "title": "Beach walk bingo",
+    "quote": "“The beach is half a mile away. My cooler would like that in feet.”",
+    "image": "/cartoons/2026-12-09-how-far-is-that-in-snack-breaks.jpg",
+    "alt": "A buyer carrying beach gear asks her agent how far the beach is in snack breaks.",
+    "pages": [
+      {
+        "lead": "Which sign marks one full mile?",
+        "note": "Say “five tomatoes” out loud. It sounds a little like “five two eight oh.” Put those four digits together.",
+        "choices": [
+          "528 feet",
+          "5,280 feet"
+        ],
+        "right": 1,
+        "why": [
+          "Five · two · eight · oh. That last “oh” is a zero.",
+          ""
+        ],
+        "hint": "Five · two · eight · oh. That last “oh” is a zero.",
+        "win": "5,280 feet make one mile. Picture five tomatoes waiting at the mile marker."
+      },
+      {
+        "lead": "The cooler only needs to go half a mile. How far is that?",
+        "note": "One full mile is 5,280 feet. Half the distance means split it into two equal parts.",
+        "choices": [
+          "2,640 feet",
+          "10,560 feet"
+        ],
+        "right": 0,
+        "why": [
+          "",
+          "Half of 5,000 is 2,500. Half of 280 is 140. Add those pieces."
+        ],
+        "hint": "Half of 5,000 is 2,500. Half of 280 is 140. Add those pieces.",
+        "win": "2,640 feet. Two walks of 2,640 feet would cover the whole mile.",
+        "calc": "5280 ÷ 2 =",
+        "walkthrough": [
+          {
+            "button": "Split the mile marker",
+            "text": "Split 5,280 into 5,000 + 280."
+          },
+          {
+            "button": "Halve each piece",
+            "text": "Half of 5,000 is 2,500. Half of 280 is 140."
+          },
+          {
+            "button": "Put them together",
+            "text": "2,500 + 140 = 2,640 feet."
+          }
+        ]
+      },
+      {
+        "lead": "The snack stand is a quarter mile away. How many feet?",
+        "note": "Your half-mile walk was 2,640 feet. A quarter mile is half of that walk.",
+        "choices": [
+          "660 feet",
+          "2,640 feet",
+          "1,320 feet"
+        ],
+        "right": 2,
+        "why": [
+          "Split 2,600 into two equal parts. Then split the last 40.",
+          "Split 2,600 into two equal parts. Then split the last 40.",
+          ""
+        ],
+        "hint": "Split 2,600 into two equal parts. Then split the last 40.",
+        "win": "1,320 feet. Start with 5,280, halve it for a half mile, then halve it again for a quarter mile.",
+        "calc": "2640 ÷ 2 ="
+      }
+    ]
+  },
+  {
+    "slug": "fence-patrol",
+    "title": "Jackson’s fence patrol",
+    "quote": "“Jackson inspected all four sides. Twice. We only need to buy the fence once.”",
+    "image": "/cartoons/2026-12-06-only-if-you-sod-the-fence.jpg",
+    "alt": "The buyer holds grass over a fence picket while the agent compares fence and sod measurements.",
+    "pages": [
+      {
+        "lead": "Run your finger along the edge of a yard. What did you just trace?",
+        "note": "The fence follows the outside edge. The distance all the way around is the perimeter.",
+        "choices": [
+          "The perimeter",
+          "The area"
+        ],
+        "right": 0,
+        "why": [
+          "",
+          "Picture a dog walking beside the fence all the way back to its gate."
+        ],
+        "hint": "Picture a dog walking beside the fence all the way back to its gate.",
+        "win": "Perimeter means one trip around the edge. You can measure that trip in feet."
+      },
+      {
+        "lead": "Jackson’s square yard has four 10-foot sides. How long is one lap?",
+        "note": "Fence order · 10 ft + 10 ft + 10 ft + 10 ft",
+        "choices": [
+          "20 feet",
+          "40 feet"
+        ],
+        "right": 1,
+        "why": [
+          "Count each side once, including the side that brings Jackson back to the gate.",
+          ""
+        ],
+        "hint": "Count each side once, including the side that brings Jackson back to the gate.",
+        "win": "40 feet. All four sides count, even the one behind you.",
+        "walkthrough": [
+          {
+            "button": "Walk the first side",
+            "text": "Jackson reaches the first corner. He has walked 10 feet."
+          },
+          {
+            "button": "Walk to the second corner",
+            "text": "10 + 10 = 20 feet. He is halfway around."
+          },
+          {
+            "button": "Finish the lap",
+            "text": "Another 10 feet, then 10 more. Jackson is back at the gate after 40 feet."
+          }
+        ]
+      },
+      {
+        "lead": "Next yard: 30 feet long and 20 feet wide. How much fence goes all the way around?",
+        "note": "It’s a rectangle. The two long sides match and the two short sides match. Include every side.",
+        "choices": [
+          "50 feet",
+          "600 feet",
+          "100 feet"
+        ],
+        "right": 2,
+        "why": [
+          "Walk the four sides in order: 30, 20, 30, 20. Add the distances.",
+          "Walk the four sides in order: 30, 20, 30, 20. Add the distances.",
+          ""
+        ],
+        "hint": "Walk the four sides in order: 30, 20, 30, 20. Add the distances.",
+        "win": "100 feet. One length plus one width is 50 feet. Double that for the whole fence."
+      }
+    ]
+  },
+  {
+    "slug": "sod-squad",
+    "title": "Sod squad",
+    "quote": "“I ordered grass for the yard. Please tell me nobody wrapped the fence.”",
+    "image": "/cartoons/2026-12-06-only-if-you-sod-the-fence.jpg",
+    "alt": "The buyer holds grass over a fence picket while the agent compares fence and sod measurements.",
+    "pages": [
+      {
+        "lead": "Which unit belongs on the grass order?",
+        "note": "One square foot is a patch 1 foot long and 1 foot wide. The lawn crew covers the ground with patches.",
+        "choices": [
+          "Feet around the edge",
+          "Square feet of ground"
+        ],
+        "right": 1,
+        "why": [
+          "Think of laying tiles. How many squares cover the ground?",
+          ""
+        ],
+        "hint": "Think of laying tiles. How many squares cover the ground?",
+        "win": "Square feet measure area. The grass covers the inside of the fence."
+      },
+      {
+        "lead": "Three rows of grass have four patches each. How much ground is covered?",
+        "note": "Each patch covers 1 square foot. Count 4 in the first row, 4 in the second and 4 in the third.",
+        "choices": [
+          "12 sq ft",
+          "7 sq ft"
+        ],
+        "right": 0,
+        "why": [
+          "",
+          "Add 4 + 4 + 4. Multiplying rows by patches per row is the shortcut."
+        ],
+        "hint": "Add 4 + 4 + 4. Multiplying rows by patches per row is the shortcut.",
+        "win": "12 square feet. A 3-by-4 rectangle fits twelve 1-foot squares.",
+        "walkthrough": [
+          {
+            "button": "Lay the first row",
+            "text": "4 grass squares cover 4 square feet."
+          },
+          {
+            "button": "Lay the second row",
+            "text": "4 + 4 = 8 square feet."
+          },
+          {
+            "button": "Lay the last row",
+            "text": "8 + 4 = 12 square feet. Three rows, four squares in each."
+          }
+        ]
+      },
+      {
+        "lead": "A rectangular lawn is 20 feet by 30 feet. How much sod covers it?",
+        "note": "Think of 20 rows, each with 30 one-foot squares.",
+        "choices": [
+          "100 sq ft",
+          "600 sq ft",
+          "50 sq ft"
+        ],
+        "right": 1,
+        "why": [
+          "Two rows of 30 make 60. Twenty rows cover ten times that much.",
+          "",
+          "Two rows of 30 make 60. Twenty rows cover ten times that much."
+        ],
+        "hint": "Two rows of 30 make 60. Twenty rows cover ten times that much.",
+        "win": "600 square feet. Multiply length by width to find the area of a rectangle.",
+        "calc": "20 × 30 ="
+      }
+    ]
+  },
+  {
+    "slug": "acre-counter",
+    "title": "The acre counter",
+    "quote": "“The listing says two acres. How many little squares are we mowing?”",
+    "image": "/cartoons/2026-12-06-only-if-you-sod-the-fence.jpg",
+    "alt": "The buyer holds grass over a fence picket while the agent compares fence and sod measurements.",
+    "pages": [
+      {
+        "lead": "Tap the label for one acre.",
+        "note": "Land survey cheat sheet · 1 acre = 43,560 square feet. That measures the ground inside the lot.",
+        "choices": [
+          "43,560 sq ft",
+          "5,280 feet"
+        ],
+        "right": 0,
+        "why": [
+          "",
+          "5,280 feet takes you along a mile of road. An acre measures a patch of land."
+        ],
+        "hint": "5,280 feet takes you along a mile of road. An acre measures a patch of land.",
+        "win": "43,560 square feet per acre. Keep the word “square” with the number."
+      },
+      {
+        "lead": "Two one-acre lots sit side by side. How many square feet altogether?",
+        "note": "One lot covers 43,560 sq ft. The other is exactly the same size.",
+        "choices": [
+          "21,780 sq ft",
+          "43,562 sq ft",
+          "87,120 sq ft"
+        ],
+        "right": 2,
+        "why": [
+          "Add 43,560 to itself, or multiply it by two.",
+          "Add 43,560 to itself, or multiply it by two.",
+          ""
+        ],
+        "hint": "Add 43,560 to itself, or multiply it by two.",
+        "win": "87,120 square feet. Each extra acre adds another 43,560 square feet.",
+        "calc": "43560 × 2 =",
+        "walkthrough": [
+          {
+            "button": "Unroll the first lot map",
+            "text": "Lot A covers 43,560 square feet."
+          },
+          {
+            "button": "Add the second lot",
+            "text": "Lot B adds another 43,560. Together they cover 87,120 square feet."
+          }
+        ]
+      },
+      {
+        "lead": "The survey shows 130,680 square feet. How many acres is that?",
+        "note": "This time you know the square feet. Find how many groups of 43,560 fit inside.",
+        "choices": [
+          "2 acres",
+          "3 acres",
+          "4 acres"
+        ],
+        "right": 1,
+        "why": [
+          "Two acres use 87,120 square feet. How many more one-acre groups are left?",
+          "",
+          "Two acres use 87,120 square feet. How many more one-acre groups are left?"
+        ],
+        "hint": "Two acres use 87,120 square feet. How many more one-acre groups are left?",
+        "win": "3 acres. Square feet ÷ 43,560 gives acres. Acres × 43,560 takes you back.",
+        "calc": "130680 ÷ 43560 ="
+      }
+    ]
+  },
+  {
+    "slug": "packing-day",
+    "title": "The chandelier caper",
+    "quote": "“I have one moving box and a very nervous velvet Elvis.”",
+    "image": "/exam-practice/seller-text.webp",
+    "alt": "The buyer checks a message beside moving boxes.",
+    "pages": [
+      {
+        "lead": "Which object is attached to the house?",
+        "note": "In the dining room, a chandelier is wired into the ceiling. A framed velvet Elvis rests on an easel.",
+        "choices": [
+          "The chandelier",
+          "The painting"
+        ],
+        "right": 0,
+        "why": [
+          "",
+          "Which one would need someone to disconnect it from the building?"
+        ],
+        "hint": "Which one would need someone to disconnect it from the building?",
+        "win": "The chandelier. A fixture is something installed as part of the property. Attachment is a useful first clue."
+      },
+      {
+        "lead": "Which item is the clearest example of personal property here?",
+        "note": "Personal property can travel with its owner. Picture the packing crew picking something up and walking away.",
+        "choices": [
+          "The wired chandelier",
+          "Elvis on his easel"
+        ],
+        "right": 1,
+        "why": [
+          "Start with the object already sitting loose in the room.",
+          ""
+        ],
+        "hint": "Start with the object already sitting loose in the room.",
+        "win": "Elvis can leave the building. The painting is movable personal property.",
+        "walkthrough": [
+          {
+            "button": "Inspect the light",
+            "text": "The chandelier is wired into the ceiling."
+          },
+          {
+            "button": "Inspect the painting",
+            "text": "The painting lifts straight off the easel. The movers could carry it out today."
+          }
+        ]
+      },
+      {
+        "lead": "Plot twist: the signed agreement says the dining-room chandelier is excluded. Does the buyer get it in this sale?",
+        "note": "“Excluded” means left out of the sale. Read the agreement for this particular house.",
+        "choices": [
+          "Yes, every installed light stays",
+          "No, the seller keeps this one"
+        ],
+        "right": 1,
+        "why": [
+          "Find the item named in the agreement. What did both sides agree to leave out?",
+          ""
+        ],
+        "hint": "Find the item named in the agreement. What did both sides agree to leave out?",
+        "win": "The seller keeps it. Identify the fixture first, then check the written terms for an exception."
+      }
+    ]
+  },
+  {
+    "slug": "price-per-square",
+    "title": "The twin kitchens",
+    "quote": "“Both kitchens have a sink. Apparently that does nothing to narrow it down.”",
+    "image": "/cartoons/2026-12-02-the-one-with-the-sink.jpg",
+    "alt": "The agent shows kitchen photos and the buyer points out that each has a sink.",
+    "pages": [
+      {
+        "lead": "Which two numbers tell you the sale price per square foot?",
+        "note": "A sold-home card shows $300,000, 1,500 square feet of living area, and two sinks.",
+        "choices": [
+          "Sale price and sink count",
+          "Sale price and living area"
+        ],
+        "right": 1,
+        "why": [
+          "The word “per” asks what one square foot costs. Which number counts the square feet?",
+          ""
+        ],
+        "hint": "The word “per” asks what one square foot costs. Which number counts the square feet?",
+        "win": "Use the sale price and living area. Use the same area definition for both homes."
+      },
+      {
+        "lead": "The home sold for $300,000 and has 1,500 sq ft of living area. What did one square foot cost?",
+        "note": "Share the price evenly across all 1,500 square feet.",
+        "choices": [
+          "$200 per sq ft",
+          "$2,000 per sq ft"
+        ],
+        "right": 0,
+        "why": [
+          "",
+          "Try 300,000 ÷ 1,500. Check by multiplying your answer back by 1,500."
+        ],
+        "hint": "Try 300,000 ÷ 1,500. Check by multiplying your answer back by 1,500.",
+        "win": "$200 per square foot. 1,500 × $200 takes you back to $300,000.",
+        "calc": "300000 ÷ 1500 =",
+        "walkthrough": [
+          {
+            "button": "Start with a smaller number",
+            "text": "Think in hundreds: $300,000 is 3,000 hundreds."
+          },
+          {
+            "button": "Share the hundreds",
+            "text": "3,000 hundreds divided among 1,500 square feet gives each square two hundreds, or $200."
+          }
+        ]
+      },
+      {
+        "lead": "Which home sold for less per square foot of living area?",
+        "note": "Pine sold for $300,000 with 1,500 sq ft ($200 per sq ft). Palm sold for $330,000 with 2,000 sq ft.",
+        "choices": [
+          "Pine",
+          "They match",
+          "Palm"
+        ],
+        "right": 2,
+        "why": [
+          "For Palm, divide 330,000 by 2,000. Compare that result with $200.",
+          "For Palm, divide 330,000 by 2,000. Compare that result with $200.",
+          ""
+        ],
+        "hint": "For Palm, divide 330,000 by 2,000. Compare that result with $200.",
+        "win": "Palm is $165 per square foot. A bigger total price can still buy each square foot for less.",
+        "calc": "330000 ÷ 2000 ="
+      }
+    ]
+  },
+  {
+    "slug": "storefront-shuffle",
+    "title": "Storefront shuffle",
+    "quote": "“One light bulb comes in a box of twelve. Apparently rent comes in twelves, too.”",
+    "image": "/cartoons/2026-12-12-they-come-by-the-dozen.jpg",
+    "alt": "The buyer holds a box of twelve bulbs while the agent points to one empty socket.",
+    "pages": [
+      {
+        "lead": "The sign says “$24 per square foot per year.” How much does one square foot cost for one month?",
+        "note": "Twelve months share the $24. Think of putting the same number of dollars in twelve envelopes.",
+        "choices": [
+          "$24",
+          "$2"
+        ],
+        "right": 1,
+        "why": [
+          "Two dollars in each of twelve envelopes makes $24.",
+          ""
+        ],
+        "hint": "Two dollars in each of twelve envelopes makes $24.",
+        "win": "$2 per square foot per month. Read the time period on the sign before using the price."
+      },
+      {
+        "lead": "Your shop has 1,000 square feet. What is its monthly base rent?",
+        "note": "You just found the monthly price for one square foot: $2. The shop has 1,000 of them.",
+        "choices": [
+          "$2,000",
+          "$24,000"
+        ],
+        "right": 0,
+        "why": [
+          "",
+          "Multiply the monthly price by the size of the shop."
+        ],
+        "hint": "Multiply the monthly price by the size of the shop.",
+        "win": "$2 × 1,000 = $2,000 a month in base rent.",
+        "walkthrough": [
+          {
+            "button": "Price one square foot",
+            "text": "One square foot costs $2 for one month."
+          },
+          {
+            "button": "Price ten square feet",
+            "text": "Ten square feet cost 10 × $2 = $20 per month."
+          },
+          {
+            "button": "Price the whole shop",
+            "text": "All 1,000 square feet cost 1,000 × $2 = $2,000 per month."
+          }
+        ]
+      },
+      {
+        "lead": "A bakery has 600 sq ft at $36 per sq ft per year. What is the monthly base rent?",
+        "note": "Start small again. Find one month for one square foot, then multiply by 600. Leave any extra lease charges out of this example.",
+        "choices": [
+          "$21,600",
+          "$1,800",
+          "$3"
+        ],
+        "right": 1,
+        "why": [
+          "$36 ÷ 12 = $3 per square foot per month. Now price all 600 square feet.",
+          "",
+          "$36 ÷ 12 = $3 per square foot per month. Now price all 600 square feet."
+        ],
+        "hint": "$36 ÷ 12 = $3 per square foot per month. Now price all 600 square feet.",
+        "win": "$1,800. Three dollars a month times 600 square feet pays the monthly base rent.",
+        "calc": "36 ÷ 12 × 600 ="
+      }
+    ]
+  },
+  {
+    "slug": "down-payment",
+    "title": "The down-payment jar",
+    "quote": "“The house has a price tag. How big does my part of the jar need to be?”",
+    "image": "/exam-practice/hoa.webp",
+    "alt": "The buyer and agent work through numbers together at a café table.",
+    "pages": [
+      {
+        "lead": "A buyer puts 10% down. How many of ten equal piles does the buyer supply?",
+        "note": "Ten equal piles make the whole price. Each pile is one tenth, or 10%.",
+        "choices": [
+          "One pile",
+          "Ten piles"
+        ],
+        "right": 0,
+        "why": [
+          "",
+          "Ten piles would pay for the whole house. How many piles make just one tenth?"
+        ],
+        "hint": "Ten piles would pay for the whole house. How many piles make just one tenth?",
+        "win": "One pile. A down payment is the part of the purchase price the buyer supplies up front."
+      },
+      {
+        "lead": "The house costs $200,000. What is a 10% down payment?",
+        "note": "Divide the price into ten equal piles. You need one pile.",
+        "choices": [
+          "$2,000",
+          "$20,000"
+        ],
+        "right": 1,
+        "why": [
+          "Divide $200,000 by 10. Try multiplying your choice by ten to check it.",
+          ""
+        ],
+        "hint": "Divide $200,000 by 10. Try multiplying your choice by ten to check it.",
+        "win": "$20,000 is one tenth of $200,000.",
+        "calc": "200000 ÷ 10 =",
+        "walkthrough": [
+          {
+            "button": "Split the price",
+            "text": "Imagine ten envelopes sharing $200,000 evenly."
+          },
+          {
+            "button": "Open one envelope",
+            "text": "Each has $20,000. Ten envelopes of $20,000 would add back up to $200,000."
+          }
+        ]
+      },
+      {
+        "lead": "Same house. The buyer now puts 20% down. How much of the price still needs a loan?",
+        "note": "One 10% pile is $20,000. Two piles are $40,000. The loan covers the rest of the $200,000 price.",
+        "choices": [
+          "$40,000",
+          "$180,000",
+          "$160,000"
+        ],
+        "right": 2,
+        "why": [
+          "Subtract the buyer’s two piles from the whole price.",
+          "Subtract the buyer’s two piles from the whole price.",
+          ""
+        ],
+        "hint": "Subtract the buyer’s two piles from the whole price.",
+        "win": "$160,000. The $40,000 down payment and $160,000 loan add back up to $200,000.",
+        "calc": "200000 − 40000 ="
+      }
+    ]
+  },
+  {
+    "slug": "equity-elevator",
+    "title": "The equity elevator",
+    "quote": "“The house went up in value. Did the mortgage ride the elevator too?”",
+    "image": "/exam-practice/mailbox.webp",
+    "alt": "A homeowner polishes the pineapple mailbox outside his home.",
+    "pages": [
+      {
+        "lead": "A home is worth $200,000 with one mortgage of $160,000. Which part is the owner’s equity?",
+        "note": "Imagine two slices of the $200,000 value. The loan takes $160,000. Equity is the slice left for the owner.",
+        "choices": [
+          "The $160,000 loan",
+          "The $40,000 left over"
+        ],
+        "right": 1,
+        "why": [
+          "Start with the whole value and subtract the loan.",
+          ""
+        ],
+        "hint": "Start with the whole value and subtract the loan.",
+        "win": "$40,000 of equity. Value minus debt secured by the home gives the owner’s equity."
+      },
+      {
+        "lead": "The home is still worth $200,000. The owner pays the loan balance down to $150,000. How much equity now?",
+        "note": "Same home value, smaller debt. Subtract the new balance from the value.",
+        "choices": [
+          "$50,000",
+          "$10,000"
+        ],
+        "right": 0,
+        "why": [
+          "",
+          "$10,000 is the increase. The question asks for all the equity."
+        ],
+        "hint": "$10,000 is the increase. The question asks for all the equity.",
+        "win": "$50,000. Paying $10,000 off the loan added $10,000 to the owner’s slice.",
+        "walkthrough": [
+          {
+            "button": "Read the value",
+            "text": "The house is worth $200,000."
+          },
+          {
+            "button": "Take out the debt",
+            "text": "Set aside the $150,000 still owed. The remaining $50,000 is equity."
+          }
+        ]
+      },
+      {
+        "lead": "Now the value rises to $220,000. The loan stays at $150,000. Where does the equity elevator stop?",
+        "note": "Use today’s value and today’s debt. The house has just this one loan.",
+        "choices": [
+          "$20,000",
+          "$50,000",
+          "$70,000"
+        ],
+        "right": 2,
+        "why": [
+          "You already had $50,000 of equity. The value rose another $20,000.",
+          "You already had $50,000 of equity. The value rose another $20,000.",
+          ""
+        ],
+        "hint": "You already had $50,000 of equity. The value rose another $20,000.",
+        "win": "$70,000. The extra $20,000 in value increased equity by the same amount.",
+        "calc": "220000 − 150000 ="
+      }
+    ]
+  },
+  {
+    "slug": "seller-net",
+    "title": "The closing envelope",
+    "quote": "“The house sold for $220,000. Why is my envelope so much thinner?”",
+    "image": "/exam-practice/hoa.webp",
+    "alt": "The buyer and agent look over figures at a closing table.",
+    "pages": [
+      {
+        "lead": "The house sells for $220,000. The mortgage payoff is $150,000. Who gets that $150,000 at closing?",
+        "note": "A payoff is the amount needed to finish paying the loan. The closing uses part of the sale money to do that.",
+        "choices": [
+          "The lender",
+          "The seller"
+        ],
+        "right": 0,
+        "why": [
+          "",
+          "Who lent the money that still has to be paid back?"
+        ],
+        "hint": "Who lent the money that still has to be paid back?",
+        "win": "The lender gets the payoff. The rest of the sale money can go toward costs and the seller."
+      },
+      {
+        "lead": "How much is left after the mortgage payoff, before selling costs?",
+        "note": "Start with the $220,000 sale price. Take out the $150,000 payoff.",
+        "choices": [
+          "$150,000",
+          "$70,000"
+        ],
+        "right": 1,
+        "why": [
+          "Count up from $150,000 to $220,000. What is the difference?",
+          ""
+        ],
+        "hint": "Count up from $150,000 to $220,000. What is the difference?",
+        "win": "$70,000 remains. One more bill goes in the closing calculation.",
+        "walkthrough": [
+          {
+            "button": "Start with the sale money",
+            "text": "The closing has $220,000 from the sale."
+          },
+          {
+            "button": "Pay the lender",
+            "text": "The lender gets $150,000. That leaves $70,000 before other costs."
+          }
+        ]
+      },
+      {
+        "lead": "Selling costs are $6,000. How much goes into the seller’s envelope?",
+        "note": "There is $70,000 left after the payoff. These are the only remaining costs in this example.",
+        "choices": [
+          "$64,000",
+          "$76,000",
+          "$214,000"
+        ],
+        "right": 0,
+        "why": [
+          "",
+          "Costs come out of the money left. Take $6,000 away from $70,000.",
+          "Costs come out of the money left. Take $6,000 away from $70,000."
+        ],
+        "hint": "Costs come out of the money left. Take $6,000 away from $70,000.",
+        "win": "$64,000 in net proceeds. Start with the sale price, subtract the payoff, then subtract the seller’s costs.",
+        "calc": "70000 − 6000 ="
+      }
+    ]
+  }
+]

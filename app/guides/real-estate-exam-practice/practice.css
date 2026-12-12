@@ -512,3 +512,20 @@
   background-size: contain;
   background-repeat: no-repeat;
 }
+
+#exam-practice .tour-start {
+  color: var(--teal);
+  font-weight: 650;
+}
+#exam-practice .scene.tour-art {
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+#exam-practice .pick select {
+  max-width: 100%;
+  min-width: 0;
+}
+@media (max-width: 600px) {
+  #exam-practice .lesson-bar { gap: 4px; }
+  #exam-practice .pick { flex-wrap: nowrap; max-width: 100%; }
+}

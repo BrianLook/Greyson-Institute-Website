@@ -3,7 +3,9 @@
 import { useEffect, useRef } from "react";
 import { analyticsSender } from "@/lib/site-analytics";
 import { mountLessonPlayer } from "./lesson-player";
-const scenes = ["mailbox", "seller-text", "hoa", "hoa-challenge", "june-taxes", "closing-day"];
+import openHouseGames from "./open-house-games.json";
+
+const scenes = ["mailbox", "seller-text", "hoa", "hoa-challenge", "june-taxes", "closing-day", ...openHouseGames.map(game => game.slug)];
 export default function Practice() {
   const root = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -66,15 +68,23 @@ export default function Practice() {
       <section className="lesson-card" aria-label="Practice scene">
         <div className="lesson-bar">
           <span className="brand">Agent Notebook</span>
+          <button className="tour-start" type="button" hidden>Play the 10-game open house →</button>
           <label className="pick">
             Play a scene{" "}
             <select defaultValue="The HOA dues" disabled>
-              <option>The mailbox</option>
-              <option>The seller’s text</option>
-              <option>The HOA dues</option>
-              <option>The $649 HOA challenge</option>
-              <option>The June property tax question</option>
-              <option>Who gets closing day?</option>
+              <optgroup label="Agent Notebook">
+                <option>The mailbox</option>
+                <option>The seller’s text</option>
+                <option>The HOA dues</option>
+                <option>The $649 HOA challenge</option>
+                <option>The June property tax question</option>
+                <option>Who gets closing day?</option>
+              </optgroup>
+              <optgroup label="10-game open house">
+                {openHouseGames.map(game => (
+                  <option key={game.slug} value={game.slug}>{game.title}</option>
+                ))}
+              </optgroup>
             </select>
           </label>
         </div>

@@ -6,7 +6,7 @@ import "./practice.css";
 export const metadata: Metadata = {
   title: "Real estate exam practice games",
   description:
-    "Learn HOA proration, comparable sales, and counteroffers through illustrated, step-by-step practice games.",
+    "Play the 10-game open house and practice real estate math, fixtures, HOA proration and counteroffers with cartoons, hints and worked answers.",
   alternates: { canonical: "/guides/real-estate-exam-practice" },
   openGraph: {
     title: "Wait, didn’t the seller already pay? | Greyson Institute",

@@ -1,4 +1,6 @@
-import lessons from "./lessons";
+import notebookLessons from "./lessons";
+import openHouseGames from "./open-house-games.json";
+const lessons = [...notebookLessons, ...openHouseGames];
 const images = ["mailbox", "seller-text", "hoa", "hoa", "hoa", "hoa"];
 export function mountLessonPlayer(root, selected, track) {
   const el = (s) => root.querySelector(s);
@@ -8,6 +10,14 @@ export function mountLessonPlayer(root, selected, track) {
   let started = false;
   let completed = false;
   const earned = new Set();
+  const stampKey = "greyson-open-house-completed-v1";
+  let stamps = new Set();
+  try {
+    const saved = JSON.parse(localStorage.getItem(stampKey));
+    if (Array.isArray(saved)) {
+      stamps = new Set(openHouseGames.filter(game => saved.includes(game.slug)).map(game => game.slug));
+    }
+  } catch { /* The games also work when storage is unavailable. */ }
   let won = false;
   const select = el("select"),
     next = el(".action"),
@@ -136,6 +146,12 @@ export function mountLessonPlayer(root, selected, track) {
     won = true;
     if (step === lessons[index].pages.length - 1 && !completed) {
       completed = true;
+      if (lessons[index].slug) {
+        stamps.add(lessons[index].slug);
+        try {
+          localStorage.setItem(stampKey, JSON.stringify([...stamps]));
+        } catch { /* Keep progress for this visit. */ }
+      }
       track("exam_scene_complete", index);
     }
     if (step === lessons[index].pages.length - 1 && index < coreSceneCount)
@@ -292,7 +308,9 @@ export function mountLessonPlayer(root, selected, track) {
     const image = s.illustration;
     scene.hidden = !image && (p > 0 || !g.alt);
     scene.classList.toggle("month-guide", Boolean(image));
-    scene.style.backgroundImage = `url("${image?.src ?? "/exam-practice/" + images[index] + ".webp"}")`;
+    const source = image?.src ?? g.image ?? "/exam-practice/" + images[index] + ".webp";
+    scene.style.backgroundImage = scene.hidden ? "none" : `url("${source}")`;
+    scene.classList.toggle("tour-art", Boolean(g.slug));
     scene.setAttribute("aria-label", image?.alt ?? g.alt);
     el("h2").textContent = s.heading || g.title;
     el(".dialogue").textContent = p === 0 ? g.quote : "";
@@ -434,8 +452,20 @@ export function mountLessonPlayer(root, selected, track) {
         });
         choices.append(b);
       });
-      const h = makeButton("Walk me through it", () => {
-        feedback.textContent = s.hint;
+      let hintStep = 0;
+      const walkthrough = s.walkthrough;
+      const h = makeButton(walkthrough?.[0].button ?? "Walk me through it", () => {
+        if (!walkthrough) {
+          feedback.textContent = s.hint;
+          return;
+        }
+        feedback.textContent = walkthrough[hintStep].text;
+        hintStep++;
+        if (hintStep < walkthrough.length) h.textContent = walkthrough[hintStep].button;
+        else {
+          h.hidden = true;
+          choices.querySelector("button").focus({ preventScroll: true });
+        }
       });
       h.classList.add("hint");
       pick.append(h);
@@ -447,16 +477,25 @@ export function mountLessonPlayer(root, selected, track) {
       harder.classList.add("action-bonus");
       pick.append(harder);
     }
+    const tour = Boolean(g.slug);
+    el(".tour-start").hidden = tour;
     el(".previous").hidden = p === 0;
     el(".score").hidden = Boolean(s.heading);
     el(".score").textContent =
       "Agent Notebook · " + earned.size + " / 3 skills earned";
+    if (tour) {
+      el(".score").textContent = `Round ${p + 1} of ${g.pages.length} · ${stamps.size}/${openHouseGames.length} games earned`;
+    }
     next.hidden =
       (s.calendar === "deal" && share < 5) ||
       Boolean((s.choices || s.money || s.calendar === "owners") && !won) ||
       (s.calendar === "count" && counted < 10);
-    next.textContent =
-      s.next || (earned.size === 3 ? "Play again" : "Try another scene");
+    if (tour) {
+      if (p + 1 < g.pages.length) next.textContent = "Play round " + (p + 2);
+      else next.textContent = lessons[index + 1] ? "Next: " + lessons[index + 1].title : "Replay the open house";
+    } else {
+      next.textContent = s.next || (earned.size === 3 ? "Play again" : "Try another scene");
+    }
   }
   function enterStep() {
     won = false;
@@ -496,6 +535,10 @@ export function mountLessonPlayer(root, selected, track) {
       enterStep();
       return;
     }
+    if (lessons[index].slug) {
+      startScene(index + 1 < lessons.length ? index + 1 : notebookLessons.length);
+      return;
+    }
     if (index >= coreSceneCount) {
       startScene(2);
       return;
@@ -515,6 +558,7 @@ export function mountLessonPlayer(root, selected, track) {
       enterStep();
     }
   };
+  el(".tour-start").onclick = () => startScene(notebookLessons.length);
   select.onchange = () => startScene(select.selectedIndex);
   select.disabled = false;
   startScene(selected);
