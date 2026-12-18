@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-18",
+    "slug": "the-mower-scares-easily",
+    "title": "The mower scares easily",
+    "image": "/cartoons/2026-12-18-the-mower-scares-easily.jpg",
+    "alt": "At a Florida showing, the buyer in teal asks how many square feet are in half an acre. She crouches beside a push mower and whispers to the agent, “Tell me quietly. The mower scares easily.”",
+    "paragraphs": [
+      "Greyson’s Friday Real Estate Challenge. At a backyard showing, the listing says the whole lot is half an acre. The buyer looks down at her little push mower. It looks like it could use the weekend off."
+    ],
+    "challenge": {
+      "question": "How many square feet are in the whole half-acre lot?",
+      "choices": [
+        "A. 43,560",
+        "B. 21,780",
+        "C. 10,890"
+      ],
+      "correct": 1,
+      "hints": [
+        "That’s one full acre. Split it between two equal lots.",
+        "",
+        "That’s a quarter acre. The mower would like your answer, though."
+      ],
+      "explanation": "One acre is 43,560 square feet. Divide by two and you get 21,780. That measures the whole lot. The home, driveway and patio take up some of it, so ask how much is actually lawn before sizing up the mower.",
+      "next": "Try another lot-size conversion in The Acre Counter.",
+      "scene": "acre-counter"
+    }
+  },
+  {
     "date": "2026-12-17",
     "slug": "the-seven-am-showing",
     "title": "The 7 a.m. showing",
